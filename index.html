@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Epistolary Corpus — Brinton sample</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+  <a class="brand" href="index.html">Local Epistolary Corpus<small>Brinton sample · Penn (Kislak) letters</small></a>
+  <nav><a href="README.txt">Read me</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="search-bar">
+    <input id="q" type="search" placeholder="Search transcriptions, names, terms…" autocomplete="off" autofocus aria-label="Search the corpus">
+    <p class="search-help">Ignores case and accents. Several words = all must occur in the letter; use "quotes" for a phrase. Try: polysynthetisch · Humboldt · "first clear insight"</p>
+  </div>
+  <div class="filters">
+    <label>Writer <select id="f-writer"></select></label>
+    <label>Target term <select id="f-term"></select></label>
+    <label>Transcription <select id="f-status"></select></label>
+    <label>From year <input id="f-from" type="number" min="1800" max="1950" placeholder="1885"></label>
+    <label>To year <input id="f-to" type="number" min="1800" max="1950" placeholder="1892"></label>
+    <button id="reset" type="button">Reset</button>
+  </div>
+  <div class="result-count" id="count" aria-live="polite"></div>
+  <ul class="results" id="results"></ul>
+</main>
+<footer class="site-footer"><div class="wrap">Runs entirely in your browser from local files; no server or network needed. Scans are linked by relative path and are not included in this package.</div></footer>
+<noscript><div class="wrap"><p>JavaScript is needed for search. The letters are also plain HTML files in the <code>letters</code> folder.</p></div></noscript>
+<script src="assets/index-data.js"></script>
+<script src="assets/lec-search.js"></script>
+<script src="assets/index.js"></script>
+</body>
+</html>
