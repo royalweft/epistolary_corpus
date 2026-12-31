@@ -47,7 +47,7 @@ a:hover { text-decoration-thickness: 2px; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
 
 /* ---------- site header ---------- */
-.site-header { border-bottom: 1px solid var(--line); background: var(--panel); }
+.site-header { border-bottom: 1px solid var(--line); background: var(--panel); position: sticky; top: 0; z-index: 1000; }
 .site-header .wrap { display: flex; align-items: baseline; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
 .site-header .brand { font: 600 1.05rem var(--sans); letter-spacing: .02em; color: var(--ink); text-decoration: none; }
 .site-header .brand small { font-weight: 400; color: var(--muted); margin-left: 8px; }
