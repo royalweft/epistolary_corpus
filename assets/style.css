@@ -88,6 +88,9 @@ a:hover { text-decoration-thickness: 2px; }
   margin-left: 0;
   font-size: 8pt;
 }
+.site-header .brand strong {
+  margin-top: 5px;
+}
 
 .site-header nav {
   margin-left: auto;
