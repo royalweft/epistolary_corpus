@@ -70,7 +70,7 @@ a:hover { text-decoration-thickness: 2px; }
   column-gap: 10px;
   align-items: start;
   font: 600 1.05rem var(--sans);
-  letter-spacing: .02em;
+  /** letter-spacing: .02em; **/
   color: var(--ink);
   text-decoration: none;
 }
@@ -85,6 +85,7 @@ a:hover { text-decoration-thickness: 2px; }
   font-weight: 400;
   color: var(--muted);
   margin-left: 0;
+  font-size: 8pt;
 }
 
 .site-header nav {
