@@ -78,6 +78,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header .brand img {
   grid-row: 1 / span 2;
   display: block;
+  height: 45px;
 }
 
 .site-header .brand small {
